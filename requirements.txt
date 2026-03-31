@@ -1,0 +1,8 @@
+pandas>=1.5
+matplotlib>=3.6
+jupyter>=1.0
+notebook>=6.5
+streamlit>=1.28
+plotly>=5.18
+numpy>=1.24
+requests>=2.28
